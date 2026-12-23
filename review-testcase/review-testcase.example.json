@@ -1,0 +1,25 @@
+{
+  "srs": {
+    "type": "git",
+    "repo": "../ten-repo-srs",
+    "ref": "origin/main",
+    "fetch": true,
+    "folder": "",
+    "file_regex": "\\.(md|markdown|txt|docx|pdf)$",
+    "path_regex": ""
+  },
+  "output_dir": "Review",
+  "cache_dir": ".review-cache",
+  "req_prefixes": ["BR", "AC", "UC", "FR", "NFR", "REQ"],
+  "tc": {
+    "sheet": null,
+    "header_row": null,
+    "id_regex": "^[A-Za-z0-9_.]+(?:-[A-Za-z0-9_.]+)*-\\d{2,}[a-z]?$",
+    "columns": {},
+    "can_confirm_sheet": "Can confirm",
+    "rtm_sheet": "RTM_Coverage"
+  },
+  "tc_rules": "",
+  "decisions_file": "quyet-dinh-da-chot.md",
+  "language": "vi"
+}
